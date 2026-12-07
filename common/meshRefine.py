@@ -2,6 +2,8 @@ from numpy.polynomial import polynomial
 from math import factorial
 
 def lineExists(line2node, l2n):
+  if len(line2node)<=1: return -1
+  
   for i, l2ni in enumerate(line2node):
     if l2ni[0] == l2n[0] and l2ni[1] == l2n[1]:
       return i
